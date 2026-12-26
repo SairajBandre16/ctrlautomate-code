@@ -1,0 +1,11 @@
+# report_tool.toml: needs Python 3.15 (TOML 1.1: multi-line inline tables)
+[report]
+folders = ["exports/berlin", "exports/pune", "exports/missing"]
+output = "weekly-sales.xlsx"
+
+[health]
+timeout = 5
+urls = {
+    shop = "http://127.0.0.1:8315/",
+    api  = "http://127.0.0.1:8316/health",
+}

@@ -1,0 +1,9 @@
+# host[:port], one per line
+localhost:8441
+localhost:8442
+localhost:8443
+localhost:8444
+localhost:8445   # cert is for shop.example.test
+localhost:8446
+localhost:8447   # nothing listens here
+no-such-host.invalid

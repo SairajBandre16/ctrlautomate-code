@@ -1,0 +1,20 @@
+name: Weekly report
+
+on:
+  schedule:
+    - cron: "0 8 * * 1" # 08:00 UTC every Monday
+  workflow_dispatch: # adds a "Run workflow" button for testing
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: pip install -r requirements.txt
+      - run: python report.py
+        env:
+          REPORT_EMAIL: ${{ secrets.REPORT_EMAIL }}
+          REPORT_APP_PASSWORD: ${{ secrets.REPORT_APP_PASSWORD }}

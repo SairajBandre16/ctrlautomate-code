@@ -1,0 +1,9 @@
+[Unit]
+Description=Sort new files in Downloads
+
+[Service]
+ExecStart=/home/you/organizer/.venv/bin/python /home/you/organizer/watch_folder.py
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

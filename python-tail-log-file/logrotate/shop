@@ -1,0 +1,9 @@
+/var/log/shop/app.log {
+    daily
+    rotate 7
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}
